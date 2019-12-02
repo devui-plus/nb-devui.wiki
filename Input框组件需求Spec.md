@@ -4,8 +4,8 @@
 * 允许自定义Placeholder
 * 命令方式（Directive）使用
 * 基本样式参考devui组件库里的样式
-* 组件高度：
-  * 标准（中号）（md）：??px
+* 组件高度（box-sizing: border-box）：
+  * 标准（中号）（md）：32px
   * 小号（sm）：??px
   * 大号（lg）：??px
 * 组件宽度：默认占100%行宽
