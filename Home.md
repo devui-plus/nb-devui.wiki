@@ -28,4 +28,7 @@
   - 图片预览组件 ImagePreview
   - 输入组件 SmartInput
 
+## 组件开发方法论
+
+* [组件开发方法论系列之一——模块划分](https://github.com/devui-complementary/nb-devui/wiki/组件开发方法论系列之一——模块划分)
 
