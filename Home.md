@@ -18,15 +18,8 @@
 
 编写代码时也一样，当涉及到`ColorPicker`这个组件时，我们使用的名称，不管是文件名、模块名、组件名、变量名、方法名，都是`color picker`，只是由于命名规范问题，可能模块名叫`ColorPickerModule`，文件名叫`color-picker.module.ts`，组件名叫`ColorPickerComponent`。
 
-以下是该项目涉及的概念（不断完善和更新）
+以下是该项目涉及的概念（不断完善和更新）：[概念对齐](https://github.com/devui-plus/nb-devui/wiki/概念对齐)
 
-- 项目名称 devui-plus
-- 库名称 ng-devui-plus
-- 组件名称（按字母顺序）
-  - 颜色选择组件 ColorPicker
-  - 轮播组件 FluentSlider
-  - 图片预览组件 ImagePreview
-  - 输入组件 SmartInput
 
 ## 组件开发方法论
 
