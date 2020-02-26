@@ -9,6 +9,8 @@
 7. 最近颜色最多显示10个，提供API进行配置
 8. 渐变取色面板右侧渐变竖条的渐变色按红(#ff0000)黄(#ffff00)绿(#00ff00)青(#00ffff)蓝(#0000ff)洋红(#ff00ff)红(#ff0000)依次渐变
 
+![](https://github.com/devui-plus/nb-devui/raw/develop/src/assets/visual-draft/color-picker-1.png)
+
 # 核心交互
 
 ## 选颜色
