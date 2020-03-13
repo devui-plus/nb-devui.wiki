@@ -27,5 +27,5 @@
 
 ## 组件开发实施记录
 
-* [imagePreview组件开发记录]()
+* [imagePreview组件开发记录](https://github.com/devui-plus/nb-devui/wiki/imagePreview%E7%BB%84%E4%BB%B6%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95)
 
